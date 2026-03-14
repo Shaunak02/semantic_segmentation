@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+segment_env/
+venv/
+env/
+.venv/
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# Data
+data/
+
+# Model weights
+*.pth
+*.pt
+
+# Logs
+logs/
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db
